@@ -1,0 +1,267 @@
+/* ================================
+   Base e tipografia
+================================ */
+:root {
+  --bg: #ffffff;
+  --text: #707085;
+  --muted: #cfcfe1;
+  --accent: #ececec;
+  --accent-2: #7d7979;
+  --card: #ffffff;
+  --stroke: #1e1e27;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #ffffff 0%, #cbcbd8 100%);
+  color: var(--text);
+  font-family: "Faculty Glyphic", "Poller One", "Aladin", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+/* ================================
+   Header e navegação (consistência com produtos)
+================================ */
+header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--stroke);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  background: rgba(8, 8, 12, 0.7);
+  z-index: 50;
+}
+
+.menu-left,
+.menu-right {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.menu-left a,
+.menu-right a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-left a:hover,
+.menu-right a:hover {
+  color: var(--accent);
+  opacity: 0.9;
+}
+
+.logo-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-central {
+  height: 44px;
+  filter: drop-shadow(0 0 12px rgba(108, 240, 255, 0.2));
+}
+
+.logintop,
+.lupa-gg,
+.carrin {
+  height: 24px;
+  opacity: 0.85;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-right a:hover img {
+  transform: translateY(-1px) scale(1.03);
+  opacity: 1;
+}
+
+/* ================================
+   Título
+================================ */
+.titulo {
+  font-family: "New Rocker", "UnifrakturMaguntia", serif;
+  font-size: clamp(32px, 4vw, 56px);
+  text-align: center;
+  margin: 32px auto 8px;
+  letter-spacing: 0.06em;
+  color: var(--text);
+  text-shadow: 0 0 12px rgba(25, 229, 111, 0.15);
+}
+
+/* ================================
+   Container e conteúdo "Sobre Nós"
+================================ */
+.sobre-nos-container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.sobre-nos-texto {
+  background: linear-gradient(180deg, rgba(18, 18, 24, 0.9), rgba(12, 12, 18, 0.9));
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  position: relative;
+  overflow: hidden;
+}
+
+/* sutil “glow” decorativo */
+.sobre-nos-texto::after {
+  content: "";
+  position: absolute;
+  inset: -40% -30% auto auto;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(closest-side, rgba(108, 240, 255, 0.18), transparent 70%);
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+.sobre-nos-texto h2 {
+  font-family: "Poller One", cursive;
+  font-size: clamp(22px, 3.2vw, 32px);
+  margin: 0 0 8px 0;
+  color: var(--accent-2);
+  letter-spacing: 0.04em;
+}
+
+.sobre-nos-texto p {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: clamp(14px, 1.6vw, 16px);
+}
+
+.sobre-nos-texto p strong {
+  color: var(--text);
+}
+
+.sobre-nos-texto em {
+  color: var(--accent);
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+/* Lista de pilares */
+.sobre-nos-texto h3 {
+  font-family: "Astloch", serif;
+  font-weight: 700;
+  font-size: clamp(18px, 2.4vw, 22px);
+  margin: 22px 0 10px;
+  color: var(--text);
+}
+
+.sobre-nos-texto ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px 0;
+  display: grid;
+  gap: 12px;
+}
+
+.sobre-nos-texto li {
+  background: rgba(24, 24, 32, 0.6);
+  border: 1px solid var(--stroke);
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: var(--text);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px;
+  align-items: start;
+}
+
+.sobre-nos-texto li strong {
+  color: var(--accent);
+}
+
+/* ================================
+   Responsividade
+================================ */
+@media (max-width: 860px) {
+  header {
+    grid-template-columns: 1fr auto 1fr;
+    padding: 12px 16px;
+  }
+
+  .menu-left,
+  .menu-right {
+    gap: 12px;
+  }
+
+  .logo-central {
+    height: 38px;
+  }
+
+  .sobre-nos-container {
+    padding: 16px;
+  }
+
+  .sobre-nos-texto {
+    padding: 22px;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .menu-left a,
+  .menu-right a {
+    font-size: 12px;
+    letter-spacing: 0.06em;
+  }
+
+  .logintop,
+  .lupa-gg,
+  .carrin {
+    height: 20px;
+  }
+
+  .titulo {
+    margin-top: 24px;
+  }
+
+  .sobre-nos-texto li {
+    padding: 10px 12px;
+  }
+}
+
+/* ================================
+   Pequenas interações
+================================ */
+a.sobre-nos {
+  position: relative;
+}
+
+a.sobre-nos::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent-2) 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+a.sobre-nos:hover::after,
+a.sobre-nos[href="#"]::after {
+  transform: scaleX(1);
+}

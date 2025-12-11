@@ -1,0 +1,28 @@
+
+
+body {
+  margin: 0;
+}
+
+
+
+.carousel-container {
+  width: 60%; 
+  margin: 0 auto; 
+  position: relative; 
+  border-radius: 10px; 
+  overflow: hidden; 
+  
+ 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+
+.img-slide {
+  width: 100%; /* <-- Ocupa 100% do container */
+  height: 450px; /* <-- Ajuste esta altura como preferir */
+  object-fit: cover; /* <-- Evita que a imagem distorça */
+  display: block; /* <-- Remove espaços em branco extras */
+  border-radius: 0; /* <-- Removido daqui, está no pai */
+}
+

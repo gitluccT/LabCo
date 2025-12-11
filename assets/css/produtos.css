@@ -1,0 +1,242 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      
+      
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 50px;
+      border: none;
+    }
+
+    /* Menu à esquerda */
+    .menu-left {
+      display: flex;
+      gap: 20px;
+      font-weight: bold;
+      margin-left: -20px;
+      font-family: "Faculty Glyphic", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+     
+    }
+
+    .menu-left a {
+      text-decoration: none;
+      color: #000;
+    }
+
+    
+    /* Ícones à direita */
+    .menu-right {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .menu-right a {
+      text-decoration: none;
+      color: #000;
+      
+    }
+
+
+    .logo-central{
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+      width: 260px;
+      margin-right: 70px;
+      
+    }
+
+    .carrin{
+      width: 30px;
+    }
+    
+    .lupa-gg{
+      width: 35px;
+      
+    }
+
+    .produtos{
+      display: flex;
+      font-size: 15px;
+    }
+
+    .sobre-nos {
+      display: flex;
+      font-size: 15px;
+    }
+    
+    .contatos{
+      display: flex;
+      font-size: 15px;
+    }
+
+    .logintop {
+      display: flex;
+      width: 80px;
+    }
+
+
+
+
+
+
+
+/* PRODUTOS */
+/* --- Estilo do Card de Produto --- */
+
+/* O container principal do card */
+.produto-card {
+    width: 400px; /* Largura do card */
+    background-color: #ffffff; /* Fundo branco, para o produto se destacar */
+    border: 1px solid #eee; /* Borda sutil */
+    border-radius: 12px; /* Cantos arredondados */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra suave */
+    overflow: hidden; /* Garante que a imagem não vaze dos cantos */
+    font-family: Arial, sans-serif; /* Fonte limpa */
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+    margin-left: 25px;
+}
+
+/* Efeito de "levantar" ao passar o mouse */
+.produto-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Container da imagem do produto */
+.produto-imagem-container {
+    background-color: #f9f9f9; /* Fundo levemente cinza para a lata branca */
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.produto-imagem-container img {
+    width: 100%;
+    max-width: 400px;  /* <--- É AQUI O PONTO PRINCIPAL! */
+    height: auto;
+}
+
+/* Div de informações (nome, preço, etc.) */
+.produto-info {
+    padding: 24px;
+}
+
+/* Nome do produto (ENRG.LAB) */
+.produto-info h3 {
+    font-size: 1.8rem; /* Tamanho grande para a marca */
+    font-weight: bold;
+    color: #111;
+    margin: 0;
+}
+
+/* Sabor (Laranja, Uva, etc.) */
+.produto-info .sabor {
+    font-size: 1rem;
+    color: #777;
+    margin: 4px 0 12px;
+}
+
+/* Descrição curta */
+.produto-info .descricao {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 16px;
+    min-height: 40px; /* Garante altura uniforme se tiver vários cards */
+}
+
+/* Preço */
+.produto-info .preco {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Botão "Adicionar ao Carrinho" */
+.btn-comprar {
+    background-color: #000000; /* Cor preta, como a logo */
+    color: #ffffff; /* Texto branco */
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%; /* Ocupa a largura toda */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efeito do botão ao passar o mouse */
+.btn-comprar:hover {
+    /* DICA: Mude esta cor para a cor do sabor!
+      Laranja: #FFA500
+      Uva: #8A2BE2
+      Limão: #32CD32
+    */
+    background-color: #000000; /* Exemplo para o sabor Laranja */
+    transform: scale(1.03); /* Leve "zoom" */
+}
+
+.vitrine-produtos {
+  display: flex;
+  
+}
+
+
+
+.titulo {
+  margin-top: 50px;
+  margin-bottom: 40px;
+  margin-left: 40px;
+  text-align: center;
+  font-family: "UnifrakturMaguntia", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h3 {
+     font-family: "Aladin", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    

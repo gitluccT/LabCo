@@ -1,0 +1,207 @@
+
+    * {
+      margin: 0%;
+      padding: 0%;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('../../imagens/fundos/montanha-com-cor.jfif');
+      background-repeat:no-repeat;
+      background-size: cover;
+      padding: 0px;
+     
+      
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 50px;
+      border: none;
+    }
+
+    /* Menu à esquerda */
+    .menu-left {
+      display: flex;
+      gap: 20px;
+      font-weight: bold;
+      margin-left: -20px;
+     
+    }
+
+    .menu-left a {
+      text-decoration: none;
+      color: #000;
+    }
+
+    
+    /* Ícones à direita */
+    .menu-right {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .menu-right a {
+      text-decoration: none;
+      color: #000;
+      
+    }
+
+
+    .logo-central{
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+      width: 200px;
+
+      
+    }
+
+    .carrin{
+      width: 25px;
+    }
+    
+    .lupa-gg{
+      width: 25px;
+      
+    }
+
+    .produtos{
+      display: flex;
+      font-size: 8px;
+    }
+
+    .sobre-nos {
+      display: flex;
+      font-size: 8px;
+    }
+    
+    .contatos{
+      display: flex;
+      font-size: 8px;
+    }
+
+    .logintop {
+      display: flex;
+      width: 50px;
+    }
+
+
+.latinhabranca {
+  position: absolute;
+  left: 57%;
+  width: 35%;
+  margin-top: 100px;
+  z-index: 1;
+      
+}
+ 
+
+.sloganinicial{
+  
+  width: 280px;
+  margin-left: 5%;
+  margin-top: 150px;
+}
+
+.energy {
+  font-family: "Chonburi", serif;
+  color: rgb(0, 0, 0);
+  font-size: 50px;
+  margin-top: 90px;
+  position: absolute;
+  right: 12%;
+  z-index: 2;
+}
+
+.seguir-produtos {
+  width: 30%;
+  margin-left: 80px;
+  margin-top: 20px;
+}    
+
+.saiba-mais {
+  border-radius: 25px;
+  background-color:black ;
+  color: white ;
+  font-size: 15px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding: 7px;
+  margin-top: 80px;
+  margin-left: 96px;
+  display: flex;
+  cursor: pointer ;
+  transition: transform 0.2s;
+  transform: scale(1.05); /* Aumenta o tamanho em 5% */
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6); /* Brilho branco */
+}
+
+.saiba-mais:hover{
+  transform: scale(1.25);
+}
+
+
+.nossos-produtos{
+  background-color: white;
+  width: 300px;
+}
+
+.div-separacao-1 {
+  background-color:rgba(255, 255, 255, 0.0);
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "UnifrakturMaguntia", cursive;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: normal;
+  height: 150px;
+}
+
+
+
+.section-2 {
+  padding: 20%;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
